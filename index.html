@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adeel Abbas | Workers' Compensation &amp; Medical Billing Specialist</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f8fc;
+    color: #1b2a41;
+    line-height: 1.6;
+  }
+  .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  header {
+    background: #0b5fa5;
+    color: #ffffff;
+    padding: 50px 20px;
+    text-align: center;
+  }
+  header h1 { font-size: 2.2em; margin-bottom: 6px; }
+  header h2 { font-size: 1.15em; font-weight: normal; color: #d6e9ff; margin-bottom: 4px; }
+  header p.location { color: #cfe4fb; margin-bottom: 10px; }
+  header p.tagline { max-width: 640px; margin: 0 auto 22px; color: #eaf3ff; }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 11px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95em;
+    border: 2px solid #ffffff;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+  }
+  .btn-primary {
+    background: #ffffff;
+    color: #0b5fa5;
+  }
+  .btn-primary:hover { background: #d6e9ff; }
+  .btn-outline {
+    background: transparent;
+    color: #ffffff;
+  }
+  .btn-outline:hover { background: rgba(255, 255, 255, 0.14); }
+  section { padding: 38px 0; }
+  h3.section-title {
+    color: #0b5fa5;
+    font-size: 1.45em;
+    margin-bottom: 18px;
+    border-bottom: 3px solid #d6e9ff;
+    padding-bottom: 8px;
+  }
+  .about p { max-width: 740px; }
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 26px;
+  }
+  .stat-card {
+    background: #ffffff;
+    border: 1px solid #d6e9ff;
+    border-radius: 10px;
+    flex: 1 1 160px;
+    text-align: center;
+    padding: 20px 12px;
+  }
+  .stat-card .num { font-size: 1.8em; color: #0b5fa5; font-weight: bold; }
+  .stat-card .label { font-size: 0.9em; color: #4a5a70; margin-top: 4px; }
+  .timeline-item {
+    background: #ffffff;
+    border: 1px solid #d6e9ff;
+    border-left: 5px solid #0b5fa5;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 18px;
+  }
+  .timeline-item h4 { color: #0b5fa5; font-size: 1.15em; }
+  .timeline-item .meta { color: #5a6b80; font-size: 0.9em; margin-bottom: 10px; }
+  .timeline-item ul { padding-left: 20px; margin-top: 8px; }
+  .timeline-item li { margin-bottom: 6px; }
+  .badge {
+    display: inline-block;
+    background: #0b5fa5;
+    color: #ffffff;
+    font-size: 0.75em;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  .services-grid, .skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .service-card {
+    background: #ffffff;
+    border: 1px solid #d6e9ff;
+    border-radius: 8px;
+    padding: 14px 18px;
+    flex: 1 1 140px;
+    text-align: center;
+    font-weight: bold;
+    color: #0b5fa5;
+  }
+  .skill-tag {
+    background: #d6e9ff;
+    color: #0b5fa5;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+  }
+  .contact-box {
+    background: #ffffff;
+    border: 1px solid #d6e9ff;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+  }
+  .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .btn-dark {
+    background: #0b5fa5;
+    color: #ffffff;
+    border-color: #0b5fa5;
+  }
+  .btn-dark:hover { background: #08487d; border-color: #08487d; }
+  .btn-light-border {
+    background: #ffffff;
+    color: #0b5fa5;
+    border-color: #0b5fa5;
+  }
+  .btn-light-border:hover { background: #eaf3ff; }
+  .copy-status {
+    margin-top: 10px;
+    font-size: 0.88em;
+    color: #0b5fa5;
+    min-height: 20px;
+  }
+  footer {
+    background: #0b2a4a;
+    color: #cfe4fb;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+  }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.7em; }
+    .stats, .services-grid, .skills-grid { flex-direction: column; }
+  }
+  @media print {
+    body { background: #ffffff; }
+    .actions, .contact-actions, .copy-status { display: none; }
+    header { padding: 30px 20px; }
+    section { padding: 22px 0; }
+    .timeline-item, .stat-card, .contact-box, .service-card {
+      break-inside: avoid;
+      box-shadow: none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Adeel Abbas</h1>
+  <h2>Workers' Compensation &amp; Medical Billing Operations Specialist</h2>
+  <p class="location">Karachi, Pakistan</p>
+  <p class="tagline">Detail-oriented operations specialist focused on Workers' Compensation billing workflows, SBR processing, denial resolution, and compliant form generation.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="mailto:theadeelabbas.2002@gmail.com">Email me</a>
+    <button class="btn btn-outline" type="button" onclick="window.print()">Save / Print CV</button>
+  </div>
+</header>
+
+<div class="container">
+
+  <section class="about">
+    <h3 class="section-title">About</h3>
+    <p>Operations-focused specialist with 2+ years of experience in medical billing at Fit Solutions (a doctor management services company in Karachi). Experienced in claim submissions, denial resolution, Secondary Billing Report (SBR) workflows, and compliance paperwork across multiple service lines.</p>
+
+    <div class="stats">
+      <div class="stat-card"><div class="num">2+</div><div class="label">Years in billing operations</div></div>
+      <div class="stat-card"><div class="num">1y 4m</div><div class="label">Warehouse management</div></div>
+      <div class="stat-card"><div class="num">6</div><div class="label">Service lines billed</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="section-title">Work experience</h3>
+
+    <div class="timeline-item">
+      <h4>Medical Billing &amp; Operations Specialist — Fit Solutions, Karachi <span class="badge">Current</span></h4>
+      <div class="meta">2+ years</div>
+      <ul>
+        <li>Handling billing operations for chiropractic, acupuncture, shockwave, PRP, MMI, and PNS services</li>
+        <li>Resolving unpaid and denied claims with accurate follow-through</li>
+        <li>Running SBR (Secondary Billing Report) workflows with proper denial reasons</li>
+        <li>Manually generating RFA and CMS-1500 forms</li>
+        <li>Managing NPI, Tax ID, and W9 compliance paperwork</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <h4>Warehouse Manager</h4>
+      <div class="meta">1 year 4 months</div>
+      <ul>
+        <li>Managed warehouse inventory and stock accuracy</li>
+        <li>Led and coordinated the warehouse team</li>
+        <li>Handled customer communication and payment tracking</li>
+        <li>Oversaw order dispatching and fulfillment</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="section-title">Services billed</h3>
+    <div class="services-grid">
+      <div class="service-card">Chiropractic</div>
+      <div class="service-card">Acupuncture</div>
+      <div class="service-card">Shockwave</div>
+      <div class="service-card">PRP</div>
+      <div class="service-card">MMI</div>
+      <div class="service-card">PNS</div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="section-title">Skills</h3>
+    <div class="skills-grid">
+      <span class="skill-tag">Workers' Compensation workflows</span>
+      <span class="skill-tag">CPT codes</span>
+      <span class="skill-tag">ICD codes (working knowledge)</span>
+      <span class="skill-tag">Denied claim resolution</span>
+      <span class="skill-tag">SBR (Secondary Billing Report)</span>
+      <span class="skill-tag">RFA &amp; CMS-1500 forms</span>
+      <span class="skill-tag">NPI / Tax ID / W9 paperwork</span>
+      <span class="skill-tag">MS Excel</span>
+      <span class="skill-tag">Stock management</span>
+      <span class="skill-tag">Team leadership</span>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="section-title">Education</h3>
+    <div class="timeline-item">
+      <h4>Matriculation</h4>
+      <div class="meta">Secondary education</div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="section-title">Contact</h3>
+    <div class="contact-box">
+      <p>Feel free to reach out by email:</p>
+      <p style="margin: 10px 0;"><strong id="email-text">theadeelabbas.2002@gmail.com</strong></p>
+      <div class="contact-actions">
+        <a class="btn btn-dark" href="mailto:theadeelabbas.2002@gmail.com">Send an email</a>
+        <button class="btn btn-light-border" type="button" onclick="copyEmail()">Copy email</button>
+      </div>
+      <div class="copy-status" id="copy-status" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  &copy; Adeel Abbas
+</footer>
+
+<script>
+  function copyEmail() {
+    const email = document.getElementById("email-text").textContent.trim();
+    const status = document.getElementById("copy-status");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(function () {
+        status.textContent = "Email copied to clipboard.";
+      }).catch(function () {
+        status.textContent = "Copy manually: " + email;
+      });
+    } else {
+      status.textContent = "Copy manually: " + email;
+    }
+  }
+</script>
+
+</body>
+</html>
